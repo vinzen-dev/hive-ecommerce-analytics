@@ -1,0 +1,2 @@
+total_rows,transaction_id,transaction_date,customer_id,customer_age,gender,city,product_category,product,quantity,unit_price,payment_method,order_status,customer_rating,delivery_days
+15000,0,0,0,516,324,142,0,0,0,0,196,0,2191,1208

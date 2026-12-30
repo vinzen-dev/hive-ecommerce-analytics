@@ -1,0 +1,9 @@
+product_category,avg_rating,min_rating,max_rating,rated_orders
+Books,4.23,1,5,988
+Toys & Games,4.1,1,5,1002
+Grocery,4.08,1,5,1846
+Electronics,3.89,1,5,2167
+Home & Kitchen,3.89,1,5,1729
+Sports & Fitness,3.8,1,5,875
+Beauty & Personal Care,3.77,1,5,1368
+Fashion,3.46,1,5,2827

@@ -1,0 +1,45 @@
+s.product,s.product_category,r.avg_rating,r.rated_orders,s.units_sold,s.revenue_inr
+Programming Textbook,Books,4.3,126,311,275346.92
+Self-Help Book,Books,4.24,185,430,166917.53
+Fiction Novel,Books,4.22,229,507,172901.94
+Children's Storybook,Books,4.22,266,634,152670.36
+Competitive Exam Guide,Books,4.21,182,422,226109.40
+Cooking Oil 5L,Grocery,4.17,254,744,653948.53
+Puzzle Set,Toys & Games,4.17,262,512,198912.46
+Spice Hamper,Grocery,4.14,315,923,490715.36
+Dry Fruits Box,Grocery,4.13,248,740,574966.02
+Soft Toy,Toys & Games,4.13,221,435,210975.33
+Board Game,Toys & Games,4.09,192,368,288271.60
+Remote Control Car,Toys & Games,4.07,143,284,413812.58
+Basmati Rice 5kg,Grocery,4.07,269,789,495339.14
+Tea Powder 1kg,Grocery,4.01,346,1056,459736.25
+Snack Combo Pack,Grocery,3.99,414,1214,352387.32
+Building Blocks Set,Toys & Games,3.99,184,327,318722.04
+Non-Stick Cookware Set,Home & Kitchen,3.99,241,452,967748.20
+Mixer Grinder,Home & Kitchen,3.95,178,342,1097267.51
+Fitness Tracker,Sports & Fitness,3.95,133,199,582184.60
+LED Desk Lamp,Home & Kitchen,3.94,375,640,558233.42
+Laptop,Electronics,3.93,111,114,6096271.70
+Tablet,Electronics,3.92,199,217,4031055.29
+Smartwatch,Electronics,3.91,359,573,3911038.89
+Power Bank,Electronics,3.89,754,1167,1705391.19
+Bluetooth Headphones,Electronics,3.87,575,890,2168380.86
+Water Bottle Set,Home & Kitchen,3.86,472,816,473733.48
+Cricket Bat,Sports & Fitness,3.85,171,258,552243.56
+Smartphone,Electronics,3.85,169,181,4388090.67
+Dumbbell Set,Sports & Fitness,3.83,140,220,533301.75
+Perfume,Beauty & Personal Care,3.82,190,382,557487.64
+Hair Dryer,Beauty & Personal Care,3.82,198,400,625647.81
+Bedsheet Set,Home & Kitchen,3.82,321,579,733555.52
+Lipstick Set,Beauty & Personal Care,3.8,263,497,387288.14
+Shampoo Pack,Beauty & Personal Care,3.79,370,710,275849.21
+Air Fryer,Home & Kitchen,3.79,142,259,1386700.57
+Yoga Mat,Sports & Fitness,3.77,234,397,348340.93
+Face Moisturizer,Beauty & Personal Care,3.67,347,628,274967.85
+Badminton Racket,Sports & Fitness,3.65,197,314,455337.29
+Handbag,Fashion,3.51,436,734,1421966.75
+Running Shoes,Fashion,3.5,337,573,1660631.30
+Men's T-Shirt,Fashion,3.47,690,1133,769206.10
+Jeans,Fashion,3.45,369,627,1091085.03
+Sunglasses,Fashion,3.44,487,814,1023981.14
+Women's Kurti,Fashion,3.4,508,841,978610.03

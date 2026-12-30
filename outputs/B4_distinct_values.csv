@@ -1,0 +1,56 @@
+column_name,col_value,rows_n
+city,[Mumbai],2326
+city,[Delhi],2093
+city,[Bengaluru],1681
+city,[Chennai],1342
+city,[Hyderabad],1330
+city,[Pune],1036
+city,[Kolkata],885
+city,[Jaipur],774
+city,[Lucknow],674
+city,[Ahmedabad],640
+city,[Coimbatore],639
+city,[Kochi],590
+city,[Chandigarh],464
+city,[Thiruvananthapuram],339
+city,[],142
+city,[COIMBATORE],3
+city,[DELHI],3
+city,[LUCKNOW],3
+city,[MUMBAI],3
+city,[bengaluru],3
+city,[mumbai],3
+city,[BENGALURU],2
+city,[CHANDIGARH],2
+city,[CHENNAI],2
+city,[JAIPUR],2
+city,[Jaipur ],2
+city,[Mumbai ],2
+city,[delhi],2
+city,[pune],2
+city,[AHMEDABAD],1
+city,[Coimbatore ],1
+city,[Delhi ],1
+city,[KOLKATA],1
+city,[Kochi ],1
+city,[Kolkata ],1
+city,[THIRUVANANTHAPURAM],1
+city,[Thiruvananthapuram ],1
+city,[ahmedabad],1
+city,[chennai],1
+city,[kochi],1
+gender,[Male],7566
+gender,[Female],6651
+gender,[Other],433
+gender,[],324
+gender,[M],18
+gender,[F],8
+order_status,[Completed],12762
+order_status,[Returned],1160
+order_status,[Cancelled],1078
+payment_method,[UPI],5503
+payment_method,[Credit Card],3809
+payment_method,[Debit Card],2693
+payment_method,[Cash],1610
+payment_method,[Net Banking],1189
+payment_method,[],196

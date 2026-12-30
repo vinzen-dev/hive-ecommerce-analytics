@@ -1,0 +1,48 @@
+col_name,data_type,comment
+transaction_id,string,
+transaction_date,date,
+customer_id,string,
+customer_age,int,
+gender,string,
+city,string,
+product_category,string,
+product,string,
+quantity,int,
+unit_price,decimal(10,2),
+payment_method,string,
+order_status,string,
+customer_rating,int,
+delivery_days,int,
+transaction_value,decimal(12,2),
+,NULL,NULL
+# Detailed Table Information,NULL,NULL
+Database:           ,ecommerce_analytics ,NULL
+OwnerType:          ,USER                ,NULL
+Owner:              ,hive                ,NULL
+CreateTime:         ,Sat Nov 14 11:32:56 UTC 2026,NULL
+LastAccessTime:     ,UNKNOWN             ,NULL
+Retention:          ,0                   ,NULL
+Location:           ,file:/opt/hive/data/warehouse/ecommerce_analytics.db/transactions_clean,NULL
+Table Type:         ,EXTERNAL_TABLE      ,NULL
+Table Parameters:,NULL,NULL
+,COLUMN_STATS_ACCURATE,{\"BASIC_STATS\":\"true\",\"COLUMN_STATS\":{\"city\":\"true\",\"customer_age\":\"true\",\"customer_id\":\"true\",\"customer_rating\":\"true\",\"delivery_days\":\"true\",\"gender\":\"true\",\"order_status\":\"true\",\"payment_method\":\"true\",\"product\":\"true\",\"product_category\":\"true\",\"quantity\":\"true\",\"transaction_date\":\"true\",\"transaction_id\":\"true\",\"transaction_value\":\"true\",\"unit_price\":\"true\"}}
+,EXTERNAL            ,TRUE                
+,TRANSLATED_TO_EXTERNAL,TRUE                
+,bucketing_version   ,2                   
+,external.table.purge,TRUE                
+,numFiles            ,1                   
+,numRows             ,15000               
+,rawDataSize         ,15509224            
+,totalSize           ,222726              
+,transient_lastDdlTime,1794655976          
+,NULL,NULL
+# Storage Information,NULL,NULL
+SerDe Library:      ,org.apache.hadoop.hive.ql.io.orc.OrcSerde,NULL
+InputFormat:        ,org.apache.hadoop.hive.ql.io.orc.OrcInputFormat,NULL
+OutputFormat:       ,org.apache.hadoop.hive.ql.io.orc.OrcOutputFormat,NULL
+Compressed:         ,No                  ,NULL
+Num Buckets:        ,-1                  ,NULL
+Bucket Columns:     ,[]                  ,NULL
+Sort Columns:       ,[]                  ,NULL
+Storage Desc Params:,NULL,NULL
+,serialization.format,1                   

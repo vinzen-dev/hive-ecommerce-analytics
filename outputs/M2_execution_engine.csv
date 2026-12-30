@@ -1,0 +1,2 @@
+set
+hive.execution.engine=tez

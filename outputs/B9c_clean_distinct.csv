@@ -1,0 +1,29 @@
+column_name,col_value,rows_n
+city,[Mumbai],2334
+city,[Delhi],2099
+city,[Bengaluru],1686
+city,[Chennai],1345
+city,[Hyderabad],1330
+city,[Pune],1038
+city,[Kolkata],887
+city,[Jaipur],778
+city,[Lucknow],677
+city,[Coimbatore],643
+city,[Ahmedabad],642
+city,[Kochi],592
+city,[Chandigarh],466
+city,[Thiruvananthapuram],341
+city,[Unknown],142
+gender,[Male],7584
+gender,[Female],6659
+gender,[Other],433
+gender,[Unknown],324
+order_status,[Completed],12762
+order_status,[Returned],1160
+order_status,[Cancelled],1078
+payment_method,[UPI],5503
+payment_method,[Credit Card],3809
+payment_method,[Debit Card],2693
+payment_method,[Cash],1610
+payment_method,[Net Banking],1189
+payment_method,[Unknown],196

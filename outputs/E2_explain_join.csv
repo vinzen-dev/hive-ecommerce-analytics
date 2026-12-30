@@ -1,0 +1,46 @@
+Explain
+Plan optimized by CBO.
+
+Vertex dependency in root stage
+Reducer 2 <- Map 1 (SIMPLE_EDGE)
+Reducer 3 <- Map 1 (SIMPLE_EDGE), Reducer 2 (BROADCAST_EDGE)
+
+Stage-0
+  Fetch Operator
+    limit:-1
+    Stage-1
+      Reducer 3 vectorized
+      File Output Operator [FS_38]
+        Select Operator [SEL_37] (rows=44 width=217)
+          Output:["_col0","_col1","_col2"]
+          Map Join Operator [MAPJOIN_36] (rows=44 width=217)
+            Conds:RS_33._col0=SEL_35._col0(Inner),Output:["_col0","_col1","_col3"]
+          <-Reducer 2 [BROADCAST_EDGE] vectorized
+            BROADCAST [RS_33]
+              PartitionCols:_col0
+              Group By Operator [GBY_32] (rows=44 width=209)
+                Output:["_col0","_col1"],aggregations:["sum(VALUE._col0)"],keys:KEY._col0
+              <-Map 1 [SIMPLE_EDGE] vectorized
+                SHUFFLE [RS_31]
+                  PartitionCols:_col0
+                  Group By Operator [GBY_29] (rows=44 width=209)
+                    Output:["_col0","_col1"],aggregations:["sum(transaction_value)"],keys:product
+                    Select Operator [SEL_27] (rows=5000 width=302)
+                      Output:["product","transaction_value"]
+                      Filter Operator [FIL_25] (rows=5000 width=302)
+                        predicate:((order_status = 'Completed') and product is not null)
+                        TableScan [TS_0] (rows=15000 width=302)
+                          ecommerce_analytics@transactions_clean,transactions_clean,Tbl:COMPLETE,Col:COMPLETE,Output:["product","order_status","transaction_value","customer_rating"]
+          <-Select Operator [SEL_35] (rows=44 width=105)
+              Output:["_col0","_col1"]
+              Group By Operator [GBY_34] (rows=44 width=113)
+                Output:["_col0","_col1","_col2"],aggregations:["sum(VALUE._col0)","count(VALUE._col1)"],keys:KEY._col0
+              <-Map 1 [SIMPLE_EDGE] vectorized
+                SHUFFLE [RS_30]
+                  PartitionCols:_col0
+                  Group By Operator [GBY_28] (rows=44 width=113)
+                    Output:["_col0","_col1","_col2"],aggregations:["sum(customer_rating)","count(customer_rating)"],keys:product
+                    Filter Operator [FIL_26] (rows=15000 width=100)
+                      predicate:product is not null
+                       Please refer to the previous TableScan [TS_0]
+

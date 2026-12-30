@@ -1,0 +1,10 @@
+rule_name,transaction_id,customer_age,customer_rating,quantity,unit_price,order_status,delivery_days
+age_outside_18_100,TXN104575,150,5,2,1258.67,Completed,2
+age_outside_18_100,TXN105488,150,2,1,573.45,Completed,7
+age_outside_18_100,TXN106178,150,4,3,499.67,Completed,5
+delivery_days_below_1_delivered,TXN100255,31,4,1,394.16,Completed,0
+delivery_days_below_1_delivered,TXN103251,32,4,3,2260.19,Completed,0
+delivery_days_below_1_delivered,TXN105201,51,3,1,2685.41,Completed,0
+rating_outside_1_5,TXN100571,18,0,3,1557.11,Completed,2
+rating_outside_1_5,TXN103817,36,0,2,526.75,Completed,3
+rating_outside_1_5,TXN104284,18,0,3,518.73,Completed,3

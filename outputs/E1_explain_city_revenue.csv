@@ -1,0 +1,33 @@
+Explain
+Plan optimized by CBO.
+
+Vertex dependency in root stage
+Reducer 2 <- Map 1 (SIMPLE_EDGE)
+Reducer 3 <- Reducer 2 (SIMPLE_EDGE)
+
+Stage-0
+  Fetch Operator
+    limit:-1
+    Stage-1
+      Reducer 3 vectorized
+      File Output Operator [FS_19]
+        Select Operator [SEL_18] (rows=15 width=203)
+          Output:["_col0","_col1"]
+        <-Reducer 2 [SIMPLE_EDGE] vectorized
+          SHUFFLE [RS_17]
+            Select Operator [SEL_16] (rows=15 width=203)
+              Output:["_col0","_col1"]
+              Group By Operator [GBY_15] (rows=15 width=203)
+                Output:["_col0","_col1"],aggregations:["sum(VALUE._col0)"],keys:KEY._col0
+              <-Map 1 [SIMPLE_EDGE] vectorized
+                SHUFFLE [RS_14]
+                  PartitionCols:_col0
+                  Group By Operator [GBY_13] (rows=15 width=203)
+                    Output:["_col0","_col1"],aggregations:["sum(transaction_value)"],keys:city
+                    Select Operator [SEL_12] (rows=5000 width=296)
+                      Output:["city","transaction_value"]
+                      Filter Operator [FIL_11] (rows=5000 width=296)
+                        predicate:((order_status = 'Completed') and (city <> 'Unknown'))
+                        TableScan [TS_0] (rows=15000 width=296)
+                          ecommerce_analytics@transactions_clean,transactions_clean,Tbl:COMPLETE,Col:COMPLETE,Output:["city","order_status","transaction_value"]
+

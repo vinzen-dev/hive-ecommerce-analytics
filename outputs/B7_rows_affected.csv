@@ -1,0 +1,2 @@
+gender_abbreviated,gender_blank,city_case_or_spacing,city_blank,payment_blank,age_blank,age_out_of_range,rating_out_of_range,rating_blank_cancelled,rating_blank_delivered,delivery_blank_cancelled,delivery_blank_delivered,delivery_below_1_delivered
+26,324,45,142,196,516,12,7,1078,1113,1078,130,10

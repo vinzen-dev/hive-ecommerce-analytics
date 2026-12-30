@@ -1,0 +1,7 @@
+payment_method,orders,pct_of_orders
+UPI,5503,36.69
+Credit Card,3809,25.39
+Debit Card,2693,17.95
+Cash,1610,10.73
+Net Banking,1189,7.93
+Unknown,196,1.31

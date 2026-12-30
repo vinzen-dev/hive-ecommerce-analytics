@@ -1,0 +1,11 @@
+transactions_raw.transaction_id,transactions_raw.transaction_date,transactions_raw.customer_id,transactions_raw.customer_age,transactions_raw.gender,transactions_raw.city,transactions_raw.product_category,transactions_raw.product,transactions_raw.quantity,transactions_raw.unit_price,transactions_raw.payment_method,transactions_raw.order_status,transactions_raw.customer_rating,transactions_raw.delivery_days
+TXN100001,2024-01-01,CUST00182,44,Male,Lucknow,Beauty & Personal Care,Shampoo Pack,1,360.67,Credit Card,Returned,3,9
+TXN100002,2024-01-01,CUST01784,43,Male,Hyderabad,Grocery,Snack Combo Pack,5,309.56,Net Banking,Completed,5,3
+TXN100003,2024-01-01,CUST01824,32,Male,Delhi,Grocery,Snack Combo Pack,5,287.87,Cash,Returned,4,2
+TXN100004,2024-01-01,CUST02247,32,Male,Mumbai,Fashion,Handbag,1,1904.23,UPI,Completed,5,3
+TXN100005,2024-01-01,CUST02704,21,Other,Delhi,Home & Kitchen,Water Bottle Set,2,581.95,Cash,Completed,4,2
+TXN100006,2024-01-01,CUST01097,43,Female,Delhi,Sports & Fitness,Yoga Mat,1,820.47,Debit Card,Completed,4,2
+TXN100007,2024-01-01,CUST01244,37,Female,Kolkata,Toys & Games,Soft Toy,3,512.14,Credit Card,Completed,3,2
+TXN100008,2024-01-01,CUST00397,24,Male,Delhi,Electronics,Power Bank,2,1431.74,Credit Card,Completed,3,2
+TXN100009,2024-01-01,CUST02857,38,Other,Chandigarh,Electronics,Bluetooth Headphones,1,2693.67,Debit Card,Returned,3,NULL
+TXN100010,2024-01-01,CUST02455,43,Female,Chennai,Electronics,Bluetooth Headphones,1,2375.10,Debit Card,Completed,4,1

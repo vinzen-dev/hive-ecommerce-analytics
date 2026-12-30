@@ -1,0 +1,5 @@
+gender,orders,completed_orders,revenue_inr,pct_of_revenue,avg_order_value_inr
+Male,7584,6451,22110266.05,49.68,3427.42
+Female,6659,5654,19929626.65,44.78,3524.87
+Other,433,377,1368735.99,3.08,3630.60
+Unknown,324,280,1098700.52,2.47,3923.93
